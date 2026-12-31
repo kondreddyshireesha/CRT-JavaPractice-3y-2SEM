@@ -6,6 +6,7 @@ public class SumOfDigits {
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
+
         // System.out.println(solve(n));
         System.out.println(solve(n));
         sc.close();
@@ -19,6 +20,7 @@ public class SumOfDigits {
             n = n / 10;
 
         }
+        // System.out.println(x);
         return sum;
     }
 }
